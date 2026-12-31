@@ -4,7 +4,20 @@
 
 > **Use synthetic data only.** Not clinically validated. Tested on macOS; native Windows installation, clipboard monitoring, focus handling and network isolation have not been verified. This is not a diagnostic tool or an endorsed CPD submission system.
 
-[Quick start](#quick-start) · [Walkthrough](#walkthrough) · [Testing](#testing) · [Licensing](#licensing)
+[UI preview](#ui-preview) · [Quick start](#quick-start) · [Walkthrough](#walkthrough) · [Testing](#testing) · [Licensing](#licensing)
+
+## UI preview
+
+**Design concept, not the current Windows build.** Open [index.html](docs/preview/index.html) locally after downloading the repository. Use the arrow to enter, the sidebar to switch screens and the sun or moon to change themes. No password is needed. Data is synthetic; processing and export controls are inactive.
+
+| Workflow | Light | Dark |
+| --- | --- | --- |
+| 1. Sign in | ![Sign in, light](docs/preview/login.png) | ![Sign in, dark](docs/preview/login-dark.png) |
+| 2. Review worksheet and draft | ![Review worksheet and draft, light](docs/preview/report.png) | ![Review worksheet and draft, dark](docs/preview/report-dark.png) |
+| 3. Audit monthly activity | ![Audit monthly activity, light](docs/preview/audit.png) | ![Audit monthly activity, dark](docs/preview/audit-dark.png) |
+| 4. Reconcile imports | ![Reconcile imports, light](docs/preview/history.png) | ![Reconcile imports, dark](docs/preview/history-dark.png) |
+
+Preview assets: [Mona Sans](docs/preview/Mona-LICENSE.txt) and [Lucide](docs/preview/Lucide-LICENSE.txt). See the [current app walkthrough](#walkthrough) for working features.
 
 ## Quick start
 
